@@ -1,0 +1,18 @@
+CATÁLOGO ORTOMOLECULAR EDITABLE
+
+Todos los archivos están directamente en la raíz para facilitar GitHub Pages.
+
+Archivos principales:
+- index.html
+- styles.css
+- script.js
+- manifest.json
+- service-worker.js
+- favicon.png
+- imágenes JPG/JPEG de los productos
+
+Para publicar, sube TODO el contenido de esta carpeta directamente a la raíz del repositorio.
+No subas una carpeta exterior adicional.
+
+Las ventas se envían por WhatsApp al 334 334 0062.
+Los productos y precios se editan en script.js.
