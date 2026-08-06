@@ -995,6 +995,7 @@ footer a {
 /* Archivo imagenheader.svg */
 .hero-header-animation {
   position: relative;
+  top: -40px; /* Sube la imagen */
   z-index: 1;
   display: block;
   width: 100%;
