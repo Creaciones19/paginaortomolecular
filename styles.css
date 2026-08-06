@@ -1005,7 +1005,6 @@ footer a {
   background: transparent;
   overflow: visible;
 }
-
 @media (max-width: 1050px) {
   .hero-panel {
     transform: translateY(-24px);
@@ -1020,41 +1019,85 @@ footer a {
 
 @media (max-width: 760px) {
   .hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 50px 20px 30px;
+    overflow: hidden;
+
     background:
       radial-gradient(
-        ellipse at 50% 24%,
+        ellipse at 50% 68%,
         rgba(35, 96, 108, 0.92) 0%,
-        rgba(35, 96, 108, 0.72) 30%,
-        rgba(80, 143, 147, 0.42) 50%,
-        rgba(221, 240, 235, 0.15) 68%,
-        rgba(251, 250, 245, 0) 82%
+        rgba(35, 96, 108, 0.72) 28%,
+        rgba(80, 143, 147, 0.44) 50%,
+        rgba(221, 240, 235, 0.18) 68%,
+        rgba(251, 250, 245, 0) 84%
       ),
       linear-gradient(
         180deg,
-        #dcefeb 0%,
-        #eff7f3 42%,
-        #fbfaf5 100%
+        #fbfaf5 0%,
+        #eff7f3 46%,
+        #dcefeb 100%
       );
   }
 
+  .hero-copy {
+    order: 1;
+    position: relative;
+    z-index: 2;
+  }
+
   .hero-panel {
+    order: 2;
     width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     overflow: visible;
-    transform: translateY(-38px);
-    margin-bottom: -25px;
+    transform: translateY(-20px);
+    margin-bottom: -30px;
   }
 
   .hero-products {
     width: 100%;
-    height: 390px;
+    height: 350px;
     margin: 0 auto;
+    background: transparent;
     overflow: visible;
   }
 
+  .hero-products::before {
+    content: none;
+    display: none;
+  }
+
   .hero-header-animation {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: contain;
     object-position: center;
+    background: transparent;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 13vw, 58px);
+    line-height: 1;
+  }
+
+  .hero-copy > p {
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-points {
+    flex-direction: column;
+    gap: 8px;
   }
 }
