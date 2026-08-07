@@ -33,12 +33,12 @@ const PRODUCTS = [
     "image": "./acido-alfa-lipoico-60-cap.jpg",
     "sheet": {
       "sku": "ACIALFLIP",
-      "intro": "Compuesto antioxidante relacionado con el metabolismo energético. La página de origen también lo presenta como complemento usado en nutrición deportiva.",
+      "intro": "El ácido alfa lipoico destaca por su capacidad antioxidante y participa en el metabolismo de la energía; también se utiliza como suplemento en nutrición deportiva.",
       "description": [],
       "functions": [
         "Ayuda a neutralizar radicales libres.",
         "Participa en procesos de producción de energía.",
-        "La fuente lo relaciona con el apoyo metabólico, hepático, nervioso y cardiovascular."
+        "Puede brindar apoyo al metabolismo energético, al hígado, al sistema nervioso y al sistema cardiovascular."
       ],
       "deficiency": [],
       "warning": "Información de carácter informativo. No sustituye diagnóstico, tratamiento ni valoración de un profesional de la salud."
@@ -58,7 +58,7 @@ const PRODUCTS = [
       "functions": [
         "Participa junto con la vitamina B12 en la formación de glóbulos rojos.",
         "Interviene en la formación de neurotransmisores.",
-        "La fuente lo relaciona con la digestión, la actividad hepática y el embarazo."
+        "Favorece la digestión y la actividad hepática; durante el embarazo participa en procesos relacionados con el desarrollo del bebé."
       ],
       "deficiency": [
         "Anemia megaloblástica.",
@@ -96,7 +96,7 @@ const PRODUCTS = [
     "id": 5,
     "name": "ARGININA + ORNITINA 60 cap",
     "price": 282,
-    "category": "Aminoácidos",
+    "category": "Vitaminas",
     "slug": "arginina-ornitina-60-cap",
     "image": "./arginina-ornitina-60-cap.jpg",
     "sheet": {
@@ -104,7 +104,7 @@ const PRODUCTS = [
       "intro": "Combinación de aminoácidos relacionados con el ciclo de la urea, el metabolismo del nitrógeno y la síntesis de creatina.",
       "description": [],
       "functions": [
-        "La fuente los relaciona con la secreción de hormona del crecimiento y la síntesis proteica.",
+        "Estimulan la secreción de la hormona del crecimiento y participan en la síntesis proteica.",
         "Participan en el ciclo de la urea y en la eliminación de amoniaco.",
         "Se asocian con circulación, recuperación de tejidos y metabolismo corporal."
       ],
@@ -114,7 +114,7 @@ const PRODUCTS = [
   },
   {
     "id": 6,
-    "name": "ARGININA 30 cap",
+    "name": "ARGININA 30 cap.",
     "price": 282,
     "category": "Aminoácidos",
     "slug": "arginina-30-cap",
@@ -129,7 +129,7 @@ const PRODUCTS = [
         "Se relaciona con el ciclo de la urea y con la liberación de hormona del crecimiento."
       ],
       "deficiency": [
-        "La fuente menciona caída del cabello, estreñimiento e hígado graso como posibles signos asociados."
+        "Entre los posibles signos asociados con su deficiencia se mencionan caída del cabello, estreñimiento e hígado graso."
       ],
       "warning": "Información de carácter informativo. No sustituye diagnóstico, tratamiento ni valoración de un profesional de la salud."
     }
@@ -148,7 +148,7 @@ const PRODUCTS = [
       "functions": [
         "Ayuda a neutralizar radicales libres.",
         "El organismo puede convertir parte del betacaroteno en vitamina A.",
-        "La fuente lo relaciona con protección de la piel y respuesta inmunitaria."
+        "Contribuye a proteger la piel y participa en la respuesta inmunitaria."
       ],
       "deficiency": [],
       "warning": "Información de carácter informativo. No sustituye diagnóstico, tratamiento ni valoración de un profesional de la salud."
@@ -168,7 +168,7 @@ const PRODUCTS = [
       "functions": [
         "Ayuda a proteger la vitamina C de la oxidación.",
         "Contribuye a fortalecer las paredes capilares.",
-        "La fuente lo relaciona con resistencia frente a infecciones y acción antiinflamatoria."
+        "Puede aumentar la resistencia frente a infecciones y actuar como antiinflamatorio."
       ],
       "deficiency": [
         "Mayor facilidad para sangrado y hematomas.",
@@ -179,9 +179,9 @@ const PRODUCTS = [
   },
   {
     "id": 9,
-    "name": "Cinnamon - Bioflavonoids",
+    "name": "Cinnamon- Bioflavonoids",
     "price": 299,
-    "category": "Vitaminas",
+    "category": "Sin categoría",
     "slug": "cinnamon-bioflavonoids",
     "image": "./cinnamon-bioflavonoids.jpg",
     "sheet": {
@@ -189,7 +189,7 @@ const PRODUCTS = [
       "intro": "Fórmula basada en canela que la página presenta como complemento para el control metabólico dentro de un plan de alimentación.",
       "description": [],
       "functions": [
-        "La fuente menciona un posible apoyo moderado en el control de glucosa.",
+        "Puede brindar un apoyo moderado en la disminución de la glucosa sérica.",
         "También relaciona su efecto con colesterol y triglicéridos cuando mejora el control glucémico.",
         "Debe usarse como complemento, no como sustituto del tratamiento médico."
       ],
@@ -210,7 +210,7 @@ const PRODUCTS = [
       "description": [],
       "functions": [
         "Participa en procesos antioxidantes y de desintoxicación.",
-        "La fuente lo relaciona con protección hepática y eliminación de metales pesados.",
+        "Puede actuar como protector hepático y favorecer la eliminación de metales pesados.",
         "Puede actuar como mucolítico y apoyar la estructura de proteínas."
       ],
       "deficiency": [],
@@ -230,7 +230,7 @@ const PRODUCTS = [
       "description": [],
       "functions": [
         "Aporta aminoácidos utilizados en huesos, cartílagos, ligamentos y tendones.",
-        "La fuente lo relaciona con piel, uñas y cabello.",
+        "Puede apoyar la piel, las uñas y el cabello.",
         "Puede complementar la alimentación en rutinas de cuidado osteoarticular."
       ],
       "deficiency": [],
@@ -245,8 +245,8 @@ const PRODUCTS = [
     "slug": "colina-60-tab",
     "image": "./colina-60-tab.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Nutriente relacionado con la formación de fosfolípidos, el transporte de grasas y la función normal del sistema nervioso.",
+      "sku": "VITCOL",
+      "intro": "La colina o vitamina B4 es un nutriente lipotrópico que participa en el uso de grasas y en funciones del sistema nervioso central.",
       "description": [],
       "functions": [
         "Participa en la formación de membranas celulares.",
@@ -291,19 +291,19 @@ const PRODUCTS = [
       "functions": [
         "Participa en el metabolismo de carbohidratos y grasas.",
         "Interviene en la formación de lecitina y transporte de grasas.",
-        "La fuente lo relaciona con piel, cabello, sistema nervioso y función intestinal."
+        "Participa en funciones relacionadas con la piel, el cabello, el sistema nervioso y el intestino."
       ],
       "deficiency": [
         "Dermatitis y debilidad del cabello.",
         "Alteraciones nerviosas y estreñimiento.",
-        "La fuente menciona posibles problemas visuales."
+        "Su deficiencia puede asociarse con alteraciones visuales."
       ],
       "warning": "Información de carácter informativo. No sustituye diagnóstico, tratamiento ni valoración de un profesional de la salud."
     }
   },
   {
     "id": 15,
-    "name": "L-CARNITINA 30 tab",
+    "name": "L – CARNITINA 30 tab",
     "price": 282,
     "category": "Aminoácidos",
     "slug": "l-carnitina-30-tab",
@@ -314,7 +314,7 @@ const PRODUCTS = [
       "description": [],
       "functions": [
         "Facilita el uso de grasas como fuente energética.",
-        "La fuente lo relaciona con función cardiaca y circulación.",
+        "Participa en funciones relacionadas con el corazón y la circulación.",
         "Puede complementar dietas y actividad física, pero no se presenta como quemador de grasa por sí solo."
       ],
       "deficiency": [
@@ -335,7 +335,7 @@ const PRODUCTS = [
       "intro": "Aminoácido soluble en agua que atraviesa la barrera hematoencefálica y puede influir en neurotransmisores relacionados con el estado de ánimo.",
       "description": [],
       "functions": [
-        "La fuente lo relaciona con relajación sin pérdida de alerta.",
+        "Puede favorecer un estado de relajación sin pérdida de alerta ni concentración.",
         "Puede apoyar el control del estrés y la ansiedad.",
         "Se estudia su relación con presión arterial y respuesta inmunitaria."
       ],
@@ -347,12 +347,12 @@ const PRODUCTS = [
     "id": 17,
     "name": "LACTOBACILOS 90 cap",
     "price": 329,
-    "category": "Enzimas",
+    "category": "Vitaminas",
     "slug": "lactobacilos-90-cap",
     "image": "./lactobacilos-90-cap.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Complemento con bacterias benéficas destinado a apoyar el equilibrio de la microbiota intestinal y la función digestiva.",
+      "sku": "LAC",
+      "intro": "Los lactobacilos son bacterias benéficas que ayudan a preservar la flora intestinal y participan en la regulación del sistema inmune.",
       "description": [],
       "functions": [
         "Contribuye al equilibrio de la flora intestinal.",
@@ -371,8 +371,8 @@ const PRODUCTS = [
     "slug": "lisina-30-cap",
     "image": "./lisina-30-cap.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Aminoácido esencial relacionado con síntesis de proteínas, crecimiento, reparación de tejidos y producción de anticuerpos.",
+      "sku": "LISCAP",
+      "intro": "La lisina es un aminoácido esencial que debe obtenerse mediante la alimentación o suplementación.",
       "description": [],
       "functions": [
         "Participa en la formación y reparación de tejidos.",
@@ -387,12 +387,12 @@ const PRODUCTS = [
     "id": 19,
     "name": "LUTEÍNA 20 cap",
     "price": 340,
-    "category": "Vitaminas",
+    "category": "Aminoácidos",
     "slug": "luteina-20-cap",
     "image": "./luteina-20-cap.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Carotenoide antioxidante que se concentra en la retina y se relaciona con la protección ocular frente a la luz y el estrés oxidativo.",
+      "sku": "LUT",
+      "intro": "La luteína es un carotenoide con propiedades antioxidantes que ayuda a proteger la vista y actúa como filtro frente a ciertos efectos de la luz.",
       "description": [],
       "functions": [
         "Contribuye a la protección de la mácula y la retina.",
@@ -411,8 +411,8 @@ const PRODUCTS = [
     "slug": "metionina-40-g",
     "image": "./metionina-40-g.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Aminoácido esencial azufrado que participa en la síntesis de proteínas y en procesos de metilación y desintoxicación.",
+      "sku": "MET",
+      "intro": "La metionina es un aminoácido esencial relacionado con el metabolismo normal, la producción de energía y el mantenimiento de tejidos.",
       "description": [],
       "functions": [
         "Participa en la formación de proteínas.",
@@ -431,8 +431,8 @@ const PRODUCTS = [
     "slug": "micromin-60-cap",
     "image": "./micromin-60-cap.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Fórmula mineral diseñada para complementar la alimentación con micronutrientes necesarios en múltiples procesos metabólicos.",
+      "sku": "MICMIN",
+      "intro": "Fórmula de minerales quelados como cromo, selenio, hierro, manganeso, zinc y cobre, unidos a aminoácidos para facilitar su aprovechamiento.",
       "description": [],
       "functions": [
         "Aporta minerales usados en reacciones enzimáticas.",
@@ -451,8 +451,8 @@ const PRODUCTS = [
     "slug": "micromin-ii-30-cap",
     "image": "./micromin-ii-30-cap.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Combinación de minerales para complementar la dieta y apoyar funciones estructurales, nerviosas y metabólicas.",
+      "sku": "MICMINII",
+      "intro": "Fórmula de cromo, mineral involucrado en el metabolismo de la glucosa, los aminoácidos y el colesterol.",
       "description": [],
       "functions": [
         "Participa en el equilibrio mineral del organismo.",
@@ -471,8 +471,8 @@ const PRODUCTS = [
     "slug": "micromin-iii-90-tab",
     "image": "./micromin-iii-90-tab.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Fórmula de minerales orientada a complementar la alimentación y cubrir micronutrientes usados en numerosos procesos celulares.",
+      "sku": "MICMINIII",
+      "intro": "Fórmula de selenio, mineral con actividad antioxidante relacionado con la elasticidad de los tejidos y la formación de anticuerpos.",
       "description": [],
       "functions": [
         "Apoya funciones enzimáticas y metabólicas.",
@@ -540,7 +540,7 @@ const PRODUCTS = [
       "functions": [
         "Participa en la función muscular y nerviosa.",
         "Favorece el metabolismo de calcio, fósforo, sodio y potasio.",
-        "La fuente lo relaciona con sueño, relajación y regulación metabólica."
+        "Puede favorecer el sueño y la relajación, y participa en distintas funciones metabólicas."
       ],
       "deficiency": [
         "Calambres, espasmos y temblores.",
@@ -552,7 +552,7 @@ const PRODUCTS = [
   },
   {
     "id": 27,
-    "name": "MINERALIN IV 60 ml",
+    "name": "MINERALIN IV 60ml",
     "price": 282,
     "category": "Minerales",
     "slug": "mineralin-iv-60ml",
@@ -564,7 +564,7 @@ const PRODUCTS = [
       "functions": [
         "Participa en la producción de hormonas tiroideas.",
         "Contribuye al crecimiento, desarrollo y metabolismo energético.",
-        "La fuente lo relaciona con piel, cabello, uñas y utilización de carbohidratos."
+        "Participa en funciones relacionadas con la piel, el cabello, las uñas y el aprovechamiento de carbohidratos."
       ],
       "deficiency": [
         "Bocio e hipotiroidismo.",
@@ -582,8 +582,8 @@ const PRODUCTS = [
     "slug": "niacina",
     "image": "./niacina.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Vitamina B3 relacionada con el metabolismo energético, la función del sistema nervioso y el mantenimiento de piel y mucosas.",
+      "sku": "NIA",
+      "intro": "La niacina o vitamina B3 es una vitamina hidrosoluble que participa en la liberación de energía de los carbohidratos y en funciones del sistema nervioso.",
       "description": [],
       "functions": [
         "Participa en la conversión de alimentos en energía.",
@@ -604,8 +604,8 @@ const PRODUCTS = [
     "slug": "omega-3-90-cap",
     "image": "./omega-3-90-cap.jpeg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Fuente de ácidos grasos omega-3, relacionados con la estructura de membranas celulares y la función cardiovascular y cerebral.",
+      "sku": "OME3",
+      "intro": "Los omega-3 son ácidos grasos poliinsaturados esenciales relacionados con el crecimiento cerebral y retiniano, la inflamación, la coagulación y la presión arterial.",
       "description": [],
       "functions": [
         "Aporta ácidos grasos esenciales.",
@@ -633,7 +633,7 @@ const PRODUCTS = [
         "Complementa la función digestiva cuando la producción enzimática es insuficiente."
       ],
       "deficiency": [
-        "La fuente relaciona la insuficiencia enzimática con indigestión, digestión lenta, inflamación intestinal y mala absorción."
+        "Una producción insuficiente de enzimas digestivas puede acompañarse de indigestión, digestiones pesadas o lentas y alteraciones intestinales."
       ],
       "warning": "Información de carácter informativo. No sustituye diagnóstico, tratamiento ni valoración de un profesional de la salud."
     }
@@ -646,8 +646,8 @@ const PRODUCTS = [
     "slug": "orto-stevia-eritritol-180-g",
     "image": "./orto-stevia-eritritol-180-g.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Mezcla endulzante de stevia y eritritol para bebidas y alimentos, sin azúcar añadida.",
+      "sku": "PROMASNIN",
+      "intro": "El eritritol es un edulcorante de buen sabor, cero calorías y sin efecto glucémico, adecuado para alimentos y bebidas sin azúcar.",
       "description": [],
       "functions": [
         "Alternativa para endulzar alimentos y bebidas.",
@@ -682,12 +682,12 @@ const PRODUCTS = [
     "id": 33,
     "name": "POTASIO 100 tab",
     "price": 295,
-    "category": "Minerales",
+    "category": "Vitaminas",
     "slug": "potasio-100-tab",
     "image": "./potasio-100-tab.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Mineral y electrolito esencial relacionado con impulsos nerviosos, contracción muscular, equilibrio de líquidos y ritmo cardiaco.",
+      "sku": "POT",
+      "intro": "El potasio participa en la contracción muscular, la actividad neuromuscular y la transmisión del impulso nervioso.",
       "description": [],
       "functions": [
         "Participa en la transmisión nerviosa y actividad neuromuscular.",
@@ -710,7 +710,7 @@ const PRODUCTS = [
     "image": "./proteina-en-polvo.jpg",
     "sheet": {
       "sku": "PROPOL",
-      "intro": "Proteína en polvo sabor chocolate, sin azúcar ni conservadores según la página de origen, destinada a complementar el aporte proteico.",
+      "intro": "Proteína en polvo sabor chocolate, sin azúcar ni conservadores, elaborada con proteínas de origen animal y vegetal.",
       "description": [],
       "functions": [
         "Aporta aminoácidos para formar y reparar tejidos.",
@@ -729,8 +729,8 @@ const PRODUCTS = [
     "slug": "q10",
     "image": "./q10.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Coenzima Q10, compuesto relacionado con la producción de energía celular y con actividad antioxidante.",
+      "sku": "Q10",
+      "intro": "La coenzima Q10 participa en procesos relacionados con la transformación de los alimentos en energía y tiene actividad antioxidante.",
       "description": [],
       "functions": [
         "Participa en la producción de energía dentro de las mitocondrias.",
@@ -743,14 +743,14 @@ const PRODUCTS = [
   },
   {
     "id": 36,
-    "name": "TABLETAS DE PROTEÍNA MASTICABLES",
+    "name": "TABLETAS DE PROTEÍNA MASTICABLE 60 tab",
     "price": 299,
     "category": "Proteína",
     "slug": "tabletas-de-proteina-masticable-60-tab",
     "image": "./tabletas-de-proteina-masticable-60-tab.jpg",
     "sheet": {
-      "sku": "Consultar etiqueta",
-      "intro": "Tabletas masticables diseñadas para complementar el aporte de proteína y ayudar a sustituir opciones de bajo valor nutricional.",
+      "sku": "PROMAS",
+      "intro": "Suplemento proteínico masticable sabor chocolate, elaborado con proteínas de origen animal y vegetal y pensado como complemento entre comidas.",
       "description": [],
       "functions": [
         "Aportan proteína en una presentación práctica.",
@@ -775,7 +775,7 @@ const PRODUCTS = [
       "functions": [
         "Participa en el equilibrio de líquidos e impulsos nerviosos.",
         "Contribuye a la formación y mantenimiento del colágeno.",
-        "La fuente lo relaciona con absorción de hierro, cicatrización y función intestinal."
+        "Puede favorecer la absorción y almacenamiento del hierro, apoyar la cicatrización y estimular el movimiento intestinal."
       ],
       "deficiency": [],
       "warning": "Información de carácter informativo. No sustituye diagnóstico, tratamiento ni valoración de un profesional de la salud."
@@ -872,7 +872,7 @@ const PRODUCTS = [
   },
   {
     "id": 42,
-    "name": "VITAMINA C 100 cap",
+    "name": "VITAMINA C 100 tab",
     "price": 349,
     "category": "Vitaminas",
     "slug": "vitamina-c-100-caps",
@@ -905,7 +905,7 @@ const PRODUCTS = [
       "description": [],
       "functions": [
         "Ayuda a proteger las células frente a la oxidación.",
-        "La fuente la relaciona con piel, circulación y sistema inmunitario.",
+        "Puede apoyar la piel, el sistema circulatorio y el sistema inmunológico.",
         "Participa en la protección de grasas y otros nutrientes frente al daño oxidativo."
       ],
       "deficiency": [],
