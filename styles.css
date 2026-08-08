@@ -168,8 +168,12 @@ nav a {
 }
 
 .hero h1 em {
-  color:var(--teal);
-  font-weight:400
+  color: var(--teal);
+  font-weight: 400;
+  display: block;
+  font-size: 0.48em;
+  line-height: 1.18;
+  margin-top: 12px;
 }
 
 .hero-copy>p {
